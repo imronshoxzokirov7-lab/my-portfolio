@@ -5,7 +5,7 @@ const stopBtn = document.querySelector("#stopBtn");
 let count = 0;
 let timerId = null;
 
-// Boshlash tugmasi bosilganda
+
 startBtn.addEventListener("click", () => {
     // Agar timer allaqachon ishlayotgan bo'lsa, qayta ochilib ketishining oldini olamiz
     if (timerId !== null) return;
