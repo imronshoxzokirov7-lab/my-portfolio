@@ -1,44 +1,40 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-<meta charset="UTF-8">
-<title>3-maw</title>
-<style>
-body {
-font-family: Arial, sans-serif;
-text-align: center;
-margin-top: 100px;
-}
-#timer {
-font-size: 60px;
-color: #243b55;
-margin: 20px 0;
-}
-button {
-padding: 10px 20px;
-font-size: 16px;
-cursor: pointer;
-margin: 5px;
-border-radius: 5px;
-border: 1px solid #ccc;
-}
-#stopBtn {
-background-color: #ff4d4d;
-color: white;
-}
-#startBtn {
-background-color: #28a745;
-color: white;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imronshox Zokirov — Shaxsiy Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h2>Sekundomer va Stop tugmasi</h2>
-<h1 id="timer">0</h1>
-<div>
-<button id="startBtn">Boshlash</button>
-<button id="stopBtn">To'xtatish</button>
-</div>
-<script src="script.js"></script>
+    <div class="container">
+        <header>
+            <img src="images/avatar.png" alt="Profil rasmi" class="avatar" onerror="this.src='https://via.placeholder.com/120'">
+            <h1>Imronshox Zokirov</h1>
+            <p class="subtitle">Yosh Dasturchi & Veb-ishlab chiquvchi</p>
+        </header>
+
+        <section class="about">
+            <h2>Men haqimda</h2>
+            <p>Salom! Men veb-dasturlashni o'rganyapman. HTML, CSS va JavaScript yordamida zamonaviy saytlar yarataman hamda loyihalarimni Git va GitHub orqali boshqaraman.</p>
+        </section>
+
+        <section class="skills">
+            <h2>Ko'nikmalarim</h2>
+            <div class="tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Git & GitHub</span>
+            </div>
+        </section>
+
+        <section class="contact">
+            <button id="contactBtn">Aloqaga chiqish</button>
+            <p id="contactInfo" class="hidden">GitHub: github.com/imronshoxzokirov7-lab</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
